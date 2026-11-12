@@ -3,6 +3,22 @@
 <div align="center">
 ### **Next-Generation Full-Stack Engineering Portfolio with Embedded CMS & AI Assistant**
 
+
+# ⚡ Abhijeet Mahakur — Personal Portfolio & CMS
+
+<p align="center">
+  <a href="https://personal-portfolio-91ww.onrender.com">
+    <img src="https://img.shields.io/badge/🌐_VISIT_LIVE_PORTFOLIO-00C7FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Live Portfolio"/>
+  </a>
+</p>
+
+<p align="center">
+  🚀 <b>Explore My Portfolio</b> · 💻 <b>View My Projects</b> · 🤖 <b>Try My AI Assistant</b>
+</p>
+
+**Live Website:** https://personal-portfolio-91ww.onrender.com
+
+
 Source: [GitHub repository](https://github.com/abhijeetmahakur/Personal_Portfolio)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
